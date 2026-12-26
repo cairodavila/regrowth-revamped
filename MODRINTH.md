@@ -1,6 +1,20 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/cairodavila/regrowth-revamped/main/docs/assets/banner.png" alt="Regrowth: Revamped" width="100%">
+</p>
+
+<p align="center">
   <strong>Regrowth for modern Fabric, with village behavior that adapts to modded layouts.</strong>
 </p>
+
+> ### a major REVAMP is coming
+>
+> so far, villagers have mostly worked on the edges of a village: walls, gates, roads and lamp posts.
+>
+> next, the village starts reacting to what happens to it.
+>
+> it all stays server-side, with vanilla blocks only. check our [roadmap](https://github.com/cairodavila/regrowth-revamped/blob/main/ROADMAP.md).
+
+---
 
 > **Regrowth: Revamped is an unofficial continuation.** it's based on [Regrowth](https://github.com/mactso/Regrowth) by MacTso and Lupicus and is not an official upstream release.
 
