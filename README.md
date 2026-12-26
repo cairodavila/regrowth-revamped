@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/main/resources/icon.png" alt="Regrowth: Revamped" width="320">
+  <img src="docs/assets/banner.png" alt="Regrowth: Revamped" width="100%">
 </p>
 
 # Regrowth: Revamped
@@ -8,6 +8,15 @@
 [![Minecraft 26.2 | 26.3](https://img.shields.io/badge/Minecraft-26.2%20%7C%2026.3-62B47A)](https://www.minecraft.net/)
 [![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)](https://fabricmc.net/)
 [![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+> [!IMPORTANT]
+> ### a major REVAMP is coming
+>
+> so far, villagers have mostly worked on the edges of a village: walls, gates, roads and lamp posts.
+>
+> next, the village starts reacting to what happens to it.
+>
+> it all stays server-side, with vanilla blocks only. check our [roadmap](ROADMAP.md).
 
 an unofficial Fabric continuation of [Regrowth](https://github.com/mactso/Regrowth) by MacTso and Lupicus.
 
